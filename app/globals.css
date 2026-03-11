@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #2b4c78;
+  --primary-dark: #1f3554;
+  --secondary: #304a84;
+  --accent: #3f5e92;
+  --background: #f1f1f1;
+  --section: #f5f7fa;
+  --white: #ffffff;
+  --heading: #1f3554;
+  --muted: #5b677a;
+  --border: #d9e1ea;
+  --hero-light: #dbe7ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--heading);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section {
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.08), transparent 25%),
+    linear-gradient(135deg, #2b4c78 0%, #304a84 45%, #3f5e92 100%);
+}
